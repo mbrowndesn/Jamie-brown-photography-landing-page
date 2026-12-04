@@ -18,7 +18,7 @@ export default config({
     project: 'jamie-brown/jamie-brown',
   },
   ui: {
-    brand: { name: 'Links page' },
+    brand: { name: 'Jamie Brown' },
   },
   singletons: {
     profile: singleton({
