@@ -18,7 +18,7 @@ const profile = await reader.singletons.profile.readOrThrow();
 
 // The avatar is optional in the admin. Keystatic stores an uploaded image as a
 // public path like /images/avatar/me.jpg; when none is set, use a placeholder.
-const avatar = profile.avatar ?? 'public/images/Jamie.jpg';
+const avatar = profile.avatar ?? 'src/images/Jamie.jpg';
 ---
 
 {/* Layout provides <html>, <head> and the styled <body>; the <title> is passed as a prop. */}
